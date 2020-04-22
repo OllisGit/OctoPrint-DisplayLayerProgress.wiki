@@ -30,8 +30,8 @@ _Last Update: 22.04.2020, 18:00_
 | @MihleTX       | 21.04 | Creality printer CR-10                  |                                             |             | okay                       |
 | @MihleTX       | 21.04 | Creality printer CR-10                  |                                             | 1.20.1dev   | okay                       |
 | @spiff72       | 21.04 | MK3S                                    |                                             | 1.18.1      | nok                        |
-| @thegarbz      | 21.04 | Prusa i3 MK3S                           | OP 1.4.0                                    | 1.20.0      | nok                        |
-| @thegarbz      | 21.04 | Prusa i3 MK3S                           | OP 1.4.0                                    | 1.20.1dev   | okay                       |
+| @thegarbz      | 21.04 | Prusa i3 MK3S                           | OP 1.4.0, Pi 3b+, Py 2.7.16                 | 1.20.0      | nok                        |
+| @thegarbz      | 21.04 | Prusa i3 MK3S                           | OP 1.4.0, Pi 3b+, Py 2.7.16                 | 1.20.1dev   | okay                       |
 | @jimmykl       | 21.04 | Prusa i3 MK3S 3.8.1                     | OP 1.4.0                                    | 1.20.0      | nok                        |
 | @mitchcecg     | 21.04 | cr-10, ender 3 pro.                     | pi 3b and a 3b+                             |             | nok                        |
 | @sirl19        | 21.04 | Creality Ender 3 Pro                    |                                             | 1.20.0      | okay                       |
