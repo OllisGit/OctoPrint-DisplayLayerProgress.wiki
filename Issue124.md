@@ -29,7 +29,7 @@ _Last Update: 22.04.2020, 18:00_
 | @MihleTX       | 21.04 | MK3S                                    | RPI4 OP 1.4.0                                       | 1.20.1dev            |                            | Okay
 | @MihleTX       | 21.04 | MK3S                  |  RPI3B+ OP 1.4.0                                           |  1.20.1dev           | okay                       |
 | @MihleTX       | 21.04 | Creality printer CR-10                  | RPI4 OP 1.4.0                                            | 1.20.1dev   | okay                       |
-| @spiff72       | 21.04 | MK3S                                    |                                             | 1.19.1      | nok                        |
+| @spiff72       | 21.04 | MK3S                                    |                                             | 1.19.1      | nok - stuttering - slow                |
 | @thegarbz      | 21.04 | Prusa i3 MK3S                           | OP 1.4.0, Pi 3b+, Py 2.7.16                 | 1.20.0      | nok                        |
 | @thegarbz      | 21.04 | Prusa i3 MK3S                           | OP 1.4.0, Pi 3b+, Py 2.7.16                 | 1.20.1dev   | okay                       |
 | @jimmykl       | 21.04 | Prusa i3 MK3S 3.8.1                     | OP 1.4.0                                    | 1.20.0      | nok                        |
