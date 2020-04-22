@@ -39,7 +39,7 @@ _Last Update: 22.04.2020, 20:43_
 | @mitchcecg       | 21.04 | cr-10, ender 3 pro.                     | pi 3b and a 3b+                                  |             | nok                                       |
 | @sirl19          | 21.04 | Creality Ender 3 Pro                    |                                                  | 1.20.0      | okay                                      |
 | @sirl19          | 21.04 | Prusa-like Athorbot A01                 |                                                  | 1.20.0      | nok                                       |
-| @schorsch3000    | 21.04 | anet board running marlin 1             |                                                  |             | okay                                      |
+| @schorsch3000    | 21.04 | anet board running marlin 1             |     Octoprint 1.4.0 on Raspberry Pi 3B | 1.19.0 and since today 1.20.0             | okay  for 1.19.0 (1.20.0 printed only a few hours of 4 layer tall prints, which where fine, so far)                                  |
 | @enlight3d       | 21.04 | delta printer (FLSUN QQ-S), Klipper     | Octoprint 1.4.0 on a Raspberry Pi 3B             | 1.19.1      | nok                                       |
 | @enlight3d       | 21.04 | Anet A8                                 | Octoprint with Docker Synology NAS (DS218+)      | 1.19.1      | okay                                      |
 | @Duke194         | 22.04 | Prusa MK3S                              | OP 1.3.12 Raspberry PI 3b+                       | 1.20.0      | okay                                      |
