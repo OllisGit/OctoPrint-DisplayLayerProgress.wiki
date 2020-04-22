@@ -7,10 +7,10 @@ Because the issue appears in different 3D Printer + OctoPrint-Setups the followi
 - 1.19.0 - 1.20.0  GCode is processed in async way (sending-hook)
 - 1.20.1dev GCode listening is now done in queuing-hook
 
-_Last Update: 22.04.2020, 18:00_
+_Last Update: 22.04.2020, 19:40_
 ***
 | User           | Date  | 3D Printer                              | OP + HW + Python-Version                    | DLP-Version | Testresult                 |
-|----------------|-------|-----------------------------------------|---------------------------------------------|-------------|----------------------------|
+| -------------- | ----- | --------------------------------------- | ------------------------------------------- | ----------- | -------------------------- |
 | @mdaneman      | 05.03 | Prusa MK3S                              | 1.3.12 Pi3B 2.7                             | 1.18.1      | nok                        |
 | @mdaneman      | 16.04 | Prusa MK3S                              |                                             | 1.19.1      | okay                       |
 | @SigmaRelief   | 21.03 | Prusa                                   | 1.3.12                                      | 1.17.0      | nok                        |
@@ -26,10 +26,10 @@ _Last Update: 22.04.2020, 18:00_
 | @corporategoth | 21.04 | Prusa MK3S 3.8.1-2869                   | Pi Zero                                     | 1.19??      | sometimes                  |
 | @pablopeu      | 21.04 | Anycubic Kossel Delta Plus              | Raspi 3b+                                   |             | okay                       |
 | @szafran81     | 21.04 | Prusa MK3S MMU2S MK3S: 3.8.1MMU2: 1.0.6 | Dell 3020m mini PC with 4c/4t i5-4590T CPU  | 1.19.1      | okay                       |
-| @MihleTX       | 21.04 | Prusa MK3S 3.8.1-2869                                    | 1.4.0 PI 4 OctoPi 0.17.0                                        | 1.20.1dev            |     Okay                       | Okay
-| @MihleTX       | 21.04 | Prusa MK3S 3.8.1-2869                  |  1.4.0 PI3B+ OctoPi 0.17.0                                         |  1.20.1dev           | okay                       |
-| @MihleTX       | 21.04 | Creality printer CR-10                  | 1.4.0 PI 4 OctoPi 0.17.0                                             | 1.20.1dev   | okay                       |
-| @spiff72       | 21.04 | MK3S                                    |                                             | 1.19.1      | nok - stuttering - slow                |
+| @MihleTX       | 21.04 | Prusa MK3S 3.8.1-2869                   | 1.4.0 PI 4 OctoPi 0.17.0                    | 1.20.1dev   | okay                       | 
+| @MihleTX       | 21.04 | Prusa MK3S 3.8.1-2869                   | 1.4.0 PI3B+ OctoPi 0.17.0                   | 1.20.1dev   | okay                       |
+| @MihleTX       | 21.04 | Creality printer CR-10                  | 1.4.0 PI 4 OctoPi 0.17.0                    | 1.20.1dev   | okay                       |
+| @spiff72       | 21.04 | MK3S                                    |                                             | 1.19.1      | nok - stuttering - slow    |
 | @thegarbz      | 21.04 | Prusa i3 MK3S                           | OP 1.4.0, Pi 3b+, Py 2.7.16                 | 1.20.0      | nok                        |
 | @thegarbz      | 21.04 | Prusa i3 MK3S                           | OP 1.4.0, Pi 3b+, Py 2.7.16                 | 1.20.1dev   | okay                       |
 | @jimmykl       | 21.04 | Prusa i3 MK3S 3.8.1                     | OP 1.4.0                                    | 1.20.0      | nok                        |
