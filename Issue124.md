@@ -23,7 +23,7 @@ _Last Update: 22.04.2020, 20:43_
 | @blacksurgeon    | 14.04 | Prusa MK3S 3.8.1-2869                   | 1.4.0 PI 4 OctoPi 0.17.0                         | 1.19.1      | okay                                      |
 | @blacksurgeon    | 21.04 | Prusa MK3S 3.8.1-2869                   | 1.4.0 PI 4 OctoPi 0.17.0                         | 1.20.1-dev  | okay                                      |
 | @Eddyg87         | 15.04 | Prusa MK3S                              | ?                                                | 1.19.1      | okay with reduced speed                   |
-| @FixxCZ          | 17.04 | Prusa i3 MK3S                           | ?                                                | 1.19.1      | nok also with disabled DLP                |
+| @FixxCZ          | 17.04 | Prusa i3 MK3S                           | 1.4.0 PI 3b+ OctoPi 0.17.0                                                 | 1.19.1      | nok also with disabled DLP                |
 | @Musaihelan      | 20.04 | MINI prusa                              | ?                                                | ?           | nok                                       |
 | @Minglarn        | 20.04 |                                         | RPI3+                                            | ?           | stutters                                  |
 | @corporategoth   | 21.04 | Prusa MK3S 3.8.1-2869                   | Pi Zero                                          | 1.19??      | sometimes                                 |
