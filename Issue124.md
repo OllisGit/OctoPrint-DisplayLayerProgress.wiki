@@ -23,7 +23,7 @@ _Last Update: 22.04.2020, 18:00_
 | @FixxCZ        | 17.04 | Prusa i3 MK3S                           | ?                                           | 1.19.1      | nok also with disabled DLP |
 | @Musaihelan    | 20.04 | MINI prusa                              | ?                                           | ?           | nok                        |
 | @Minglarn      | 20.04 |                                         | RPI3+                                       | ?           | stutters                   |
-| @corporategoth | 21.04 |                                         | Pi Zero                                     | 1.19??      | sometimes                  |
+| @corporategoth | 21.04 | Prusa MK3S 3.8.1-2869                   | Pi Zero                                     | 1.19??      | sometimes                  |
 | @pablopeu      | 21.04 | Anycubic Kossel Delta Plus              | Raspi 3b+                                   |             | okay                       |
 | @szafran81     | 21.04 | Prusa MK3S MMU2S MK3S: 3.8.1MMU2: 1.0.6 | Dell 3020m mini PC with 4c/4t i5-4590T CPU  | 1.19.1      | okay                       |
 | @MihleTX       | 21.04 | MK3S                                    |                                             |             |                            |
