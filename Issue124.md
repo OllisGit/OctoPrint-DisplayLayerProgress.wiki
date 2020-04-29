@@ -54,4 +54,5 @@ _Last Update: 24.04.2020, 09:05 [comment](https://github.com/OllisGit/OctoPrint-
 | @REKLOKI         | 23.04 |                                                        |                                                  |             | nok                                        |
 | @radimsejk       | 23.04 | Prusa MK3S 3.8.1                                       | 1.4.0 OctoPi 0.17.0                              | 1.20.0      | nok - with disabled DLP                    |
 | @frd2002         | 23.04 | Prusa i3mk3S                                           | Pi4/4GB OP 1.4.0                                 | 1.20.0      | okay                                       |
-| @daavery         | 26.04 | bear/prusa mk3 3.9.0rc                                 | 1.4.0 pi3 017.0                | 1.20.0      | nok w/DLP, OK w/DLP disabled  
+| @daavery         | 26.04 | bear/prusa mk3 3.9.0rc                                 | 1.4.0 pi3 017.0                | 1.20.0      | nok w/DLP, OK w/DLP disabled                                       |
+| @evannadeau | 29.04 | mk3s with mmu2s Latest | OP 1.4.0 RaspPI 4B 2GB  | 1.20.0 | nok |
