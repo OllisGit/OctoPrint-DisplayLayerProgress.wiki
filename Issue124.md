@@ -33,7 +33,7 @@ _Last Update: 24.04.2020, 09:05 [comment](https://github.com/OllisGit/OctoPrint-
 | @MihleTX         | 21.04 | Prusa MK3S 3.8.1-2869                                  | 1.4.0 PI 4 OctoPi 0.17.0                         | 1.20.1dev   | okay - two big prints                      |
 | @MihleTX         | 21.04 | Prusa MK3S 3.8.1-2869                                  | 1.4.0 PI3B+ OctoPi 0.17.0                        | 1.20.1dev   | okay - two big prints                      |
 | @MihleTX         | 21.04 | Creality printer CR-10                                 | 1.4.0 PI 4 OctoPi 0.17.0                         | 1.20.1dev   | okay - one big print                       |
-| @spiff72         | 21.04 | MK3S                                                   |                                                  | 1.19.1      | nok - stuttering slow                      |
+| @spiff72         | 21.04 | MK3S                                                   | 1.4.0 Pi3B+ Octopi 0.16.0                                                 | 1.19.1      | nok - stuttering slow                      |
 | @thegarbz        | 21.04 | Prusa i3 MK3S                                          | OP 1.4.0, Pi 3b+, Py 2.7.16                      | 1.20.0      | nok                                        |
 | @thegarbz        | 21.04 | Prusa i3 MK3S                                          | OP 1.4.0, Pi 3b+, Py 2.7.16                      | 1.20.1dev   | okay                                       |
 | @jimmykl         | 21.04 | Prusa i3 MK3S 3.8.1                                    | OP 1.4.0                                         | 1.20.0      | nok                                        |
