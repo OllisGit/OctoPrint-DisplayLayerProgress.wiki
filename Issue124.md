@@ -2,8 +2,7 @@
 
 Because the issue appears in different 3D Printer + OctoPrint-Setups the following table should summaries all mentioned result from the ticket.
 
-## Additional infos
-If you print from SD-Card the plugin is not involved, because the GCode is not passed thru OctoPrint and can't analysed by plugins.
+PLEASE LOOK INTO THIS Wiki-PAGE AS WELL: https://github.com/OllisGit/OctoPrint-DisplayLayerProgress/wiki/How-does-the-plugin-works
 
 ## DLP Version - Overview
 - 1.17.0 - 1.18.1  GCode is processed in sync way (sending-hook)
