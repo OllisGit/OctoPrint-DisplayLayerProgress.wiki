@@ -1,0 +1,36 @@
+# How does the plugin works (since V1.21.0+)
+The following description give you some insides about how the plugin works (with default-settings).
+
+## During fileupload
+- If you upload a file via Web-UI or via OctoPrint-API (used by Slicers like CURA) each gcode line is scanned
+- If a layer-comment is identified (e.g. ```;LAYER:10```) an M117-command is **added** to the gcode. The result looks like this:
+```
+...
+;LAYER:10
+M117 INDICATOR-Layer10
+...
+```
+- The identification is done via a few regular expressions. E.g for CURA ```;\s*LAYER:\s*([0-9]+).*```
+
+  Some slicers are not able to include the layer number directly into the gcode, instead they just comment a beginning of a layer-section, like this: ```;BEFORE_LAYER_CHANGE```.
+  In that case the plugin counts the appearance of this text.
+
+  The default settings include expressions for CURA, Simplify3D, ideaMakerIn, KISSlicer, Slic3r 
+
+- HINT: You can disable the "adding-feature" during upload, but then your slicer needs to add the ```M117 INDICATOR``` into your gcode.
+- HINT: If you disable/uninstall the plugin, the ```M117 INDICATOR``` commands were still in the uploaded files. You need to reupload the file, if you want to prevent that ```INDICATOR-Layer``` appears in your printer-display!
+
+## During print
+- Plugin use the following OctoPrint-Hooks 
+  
+  (see, https://docs.octoprint.org/en/master/plugins/hooks.html#octoprint-comm-protocol-gcode-phase and https://docs.octoprint.org/en/master/modules/plugin.html?highlight=on_print_progress#octoprint.plugin.types.ProgressPlugin.on_print_progress):
+
+  1. ```octoprint.comm.protocol.gcode.queuing``` Method extracts layer-informations, other stuff like feedrate and **drops** ``` M117 INDICATOR``` command. The extraction of the values is done in a async way, so queuing thread is not blocked. 
+After all values were extracted the UI-Display (via websocket) and Printer-Display (via self._printer.commands) will be updated
+  1. ```octoprint.comm.protocol.gcode.sent``` acts like a M117-Comamnd listener. Each M117 command which is **already sent** to the printer will be grabed and send to the UI-Display (also in a async way)
+  2. ```on_print_progress``` just received the progress-value (0-100%). This value is send to UI-/Printer-Display
+
+- HINT: You can disable sending M117 Messages to the printer via Plugin-Settings, this could improve the data-transfer rate from OctoPrint to the Printer and could prevent blobs/stuttering.
+
+## Additional infos
+If you print from SD-Card the plugin is not involved, because the GCode is not passed thru OctoPrint during print and can't analysed by the plugins -> no layer-informations could be displayed.
