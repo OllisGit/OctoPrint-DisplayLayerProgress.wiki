@@ -39,5 +39,5 @@ If you print from SD-Card the plugin is not involved, because the GCode is not p
 ## PrusaSlicer 2.2.0
 go to Printer Settings, Custom G-code, Before layer change G-Code, and add (for example):
 ```
-;LAYER:[layer_num]
+M117 INDICATOR-Layer[layer_num]
 ```
