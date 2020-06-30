@@ -36,6 +36,9 @@ After all values were extracted the UI-Display (via websocket) and Printer-Displ
 If you print from SD-Card the plugin is not involved, because the GCode is not passed thru OctoPrint during print and can't analysed by the plugins -> no layer-informations could be displayed.
 
 # Manuell adding Layer-Indicators via Slicer
+If you use large gcode files (>50MB) it could be necessary to add the Layer indicators via your slicer instead of during upload by the Raspi.
+Turn off the checkbox in the settings ```Add Layer-Indicators during upload```
+
 ## PrusaSlicer 2.2.0
 go to Printer Settings, Custom G-code, Before layer change G-Code, and add (for example):
 ```
