@@ -67,3 +67,8 @@ M117 INDICATOR-Layer1
 ;LAYER:1
 ...
 ```
+....maybe you should read this as well. I found an other option without installation a new PostProcessing-Script.
+Just use the build in "Search and Replace" Script
+- Search: ```;Layer:```
+- Replace: ```M117 INDICATOR-Layer```
+- Leave reg ex unchecked
