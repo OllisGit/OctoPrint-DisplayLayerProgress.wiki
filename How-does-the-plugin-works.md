@@ -50,7 +50,7 @@ Unfortunately Cura doesn't support layer numbers during adding custom gcode...so
 
 ### Installation:
 - Download InsertAtLayerChangeEnhancement from [here](https://github.com/OllisGit/OctoPrint-DisplayLayerProgress/raw/master/Cura-PostProcessor/InsertAtLayerChangeEnhancement.py)
-- Copy the file to your Cura PostProcessingPlugin-Directory (next to InsertAtLayerChange.py) MacOS: ``cura/Resources/plugins/plugins/PostProcessingPlugin'
+- Copy the file to your Cura PostProcessingPlugin-Directory (next to InsertAtLayerChange.py) MacOS: ```cura/Resources/plugins/plugins/PostProcessingPlugin```
 - Restart/Start Cura
 - Go to Extension / Post Processing / Modify G-Code ... and add ```Insert at layer change (enhancement)```
 - Select ```Before```
