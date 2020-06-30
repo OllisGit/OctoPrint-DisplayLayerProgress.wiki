@@ -44,3 +44,26 @@ go to Printer Settings, Custom G-code, Before layer change G-Code, and add (for 
 ```
 M117 INDICATOR-Layer[layer_num]
 ```
+
+## CURA
+Unfortunately Cura doesn't support layer numbers during adding custom gcode...so I wrote a Cura PostProcesser Script. It is based on the default script 'Insert at layer change'.
+
+### Installation:
+- Download InsertAtLayerChangeEnhancement from [here](https://github.com/OllisGit/OctoPrint-DisplayLayerProgress/raw/master/Cura-PostProcessor/InsertAtLayerChangeEnhancement.py)
+- Copy the file to your Cura PostProcessingPlugin-Directory (next to InsertAtLayerChange.py) MacOS: ``cura/Resources/plugins/plugins/PostProcessingPlugin'
+- Restart/Start Cura
+- Go to Extension / Post Processing / Modify G-Code ... and add ```Insert at layer change (enhancement)```
+- Select ```Before```
+- And enter: ```M117 INDICATOR-Layer[layer_num]```
+
+After slicing and saving the file the gcode looks like this:
+```
+...
+;LAYER_COUNT:44
+M117 INDICATOR-Layer0
+;LAYER:0
+...
+M117 INDICATOR-Layer1
+;LAYER:1
+...
+```
