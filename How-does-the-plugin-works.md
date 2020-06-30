@@ -34,3 +34,10 @@ After all values were extracted the UI-Display (via websocket) and Printer-Displ
 
 ## Additional infos
 If you print from SD-Card the plugin is not involved, because the GCode is not passed thru OctoPrint during print and can't analysed by the plugins -> no layer-informations could be displayed.
+
+# Manuell adding Layer-Indicators via Slicer
+## PrusaSlicer 2.2.0
+go to Printer Settings, Custom G-code, Before layer change G-Code, and add (for example):
+```
+;LAYER:[layer_num]
+```
