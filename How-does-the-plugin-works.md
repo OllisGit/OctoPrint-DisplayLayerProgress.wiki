@@ -20,6 +20,8 @@ M117 INDICATOR-Layer10
 - HINT: You can disable the "adding-feature" during upload, but then your slicer needs to add the ```M117 INDICATOR``` into your gcode.
 - HINT: If you disable/uninstall the plugin, the ```M117 INDICATOR``` commands were still in the uploaded files. You need to reupload the file, if you want to prevent that ```INDICATOR-Layer``` appears in your printer-display!
 
+- But why did you do that??? Because during print OctoPrint doesn't provide the comments to the "plugin-processors", only real gcode. Thats the reason why I added this M117 Indicator GCode.
+
 ## During print
 - Plugin use the following OctoPrint-Hooks 
   
