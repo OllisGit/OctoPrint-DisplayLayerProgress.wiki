@@ -1,5 +1,5 @@
 # How does the plugin works (since V1.21.0+)
-The following description give you some insides about how the plugin works (with default-settings).
+The following description gives you some insides about how the plugin works (with default-settings).
 
 ## During fileupload
 - If you upload a file via Web-UI or via OctoPrint-API (used by Slicers like CURA) each gcode line is scanned
@@ -23,6 +23,21 @@ M117 INDICATOR-Layer10
 - _**But why did you do that???**_ Because during print OctoPrint doesn't provide the comments to the "plugin-processors", only real gcode. Thats the reason why I added this M117 Indicator GCode.
 
 ## During print
+- The plugin listen on different events, parse the event-payload and send this informations to the UI, EventBus and also to the printer.
+
+Here are the events:
+1. When print height changed (this is calculated based on G command and Z being present in your gcode)
+1. When layer number changed (this is calculated based on M117 INDICATOR-Layer in your gcode)
+1. When saving settings or OctoPrint UI requested it
+1. Every time if you have "Only while printing" checked and you are printing (this one is very dangerous)
+1. When print progress changed -  I think it is disabled by default
+1. When feed rate changed (this is calculated based on G command and F being present in your gcode) -  I think it is disabled by default
+1. When fan speed changed (this is calculated based on M106 in your gcode) -  I think it is disabled by default
+
+HINT: It is only sent, if the "display-message" is really changed. E.g. the display should only show layer and progress, like this ```1/23 34%```. If the feedrate is changed 100.000times, it is not sent to the printer/UI. 
+
+
+## Technical details about "event-listening"
 - Plugin use the following OctoPrint-Hooks 
   
   (see, https://docs.octoprint.org/en/master/plugins/hooks.html#octoprint-comm-protocol-gcode-phase and https://docs.octoprint.org/en/master/modules/plugin.html?highlight=on_print_progress#octoprint.plugin.types.ProgressPlugin.on_print_progress):
