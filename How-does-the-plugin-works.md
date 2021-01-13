@@ -17,6 +17,18 @@ M117 INDICATOR-Layer10
 
   The default settings include expressions for CURA, Simplify3D, ideaMakerIn, KISSlicer, Slic3r 
 
+- ATTENTION: For performance reason the scanner only includes comments that where begins in column one of a line
+
+  Working Example:
+  ```
+  ; move to layer: 10
+  G1 X45.733 Y59.266 
+  ```
+  Not working:
+  ```
+  G1 X45.733 Y59.266 ; move to layer: 10
+  ```
+
 - HINT: You can disable the "adding-feature" during upload, but then your slicer needs to add the ```M117 INDICATOR``` into your gcode.
 - HINT: If you disable/uninstall the plugin, the ```M117 INDICATOR``` commands were still in the uploaded files. You need to reupload the file, if you want to prevent that ```INDICATOR-Layer``` appears in your printer-display!
 
